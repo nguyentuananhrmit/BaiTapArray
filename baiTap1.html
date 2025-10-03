@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Bài tập Mảng</title>
+</head>
+<body class="bg-gray-50">
+  <div class="container mx-auto p-6">
+    <form class="max-w-sm mx-auto mt-8 space-y-5">
+      <!-- Nhập số để thêm vào mảng -->
+      <div>
+        <label class="block mb-2 text-sm font-medium text-gray-900">Vui lòng nhập số</label>
+        <input type="number" id="input_arr"
+          class="bg-white border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500
+                 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Ví dụ: 12" />
+      </div>
+
+      <div class="flex gap-2">
+        <button type="button"
+          class="flex-1 text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300
+                 font-medium rounded-lg text-sm px-5 py-2.5 text-center"
+          onclick="addArr()">
+          Submit
+        </button>
+
+        <button type="button"
+          class="flex-1 text-blue-700 bg-white border border-blue-700 hover:bg-blue-50 focus:ring-4 focus:outline-none
+                 focus:ring-blue-200 font-medium rounded-lg text-sm px-5 py-2.5 text-center"
+          onclick="resetArr()">
+          Reset mảng
+        </button>
+      </div>
+
+      <!-- Đổi chỗ 2 vị trí -->
+      <div class="pt-3 border-t">
+        <label class="block mb-2 text-sm font-medium text-gray-900">Đổi chỗ 2 vị trí</label>
+        <div class="flex gap-2">
+          <input type="number" id="pos1" placeholder="Vị trí 1 (index)"
+            class="bg-white border border-gray-300 text-gray-900 text-sm rounded-lg w-1/2 p-2.5">
+          <input type="number" id="pos2" placeholder="Vị trí 2 (index)"
+            class="bg-white border border-gray-300 text-gray-900 text-sm rounded-lg w-1/2 p-2.5">
+        </div>
+        <button type="button"
+          class="mt-2 text-white bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:outline-none focus:ring-purple-300
+                 font-medium rounded-lg text-sm px-5 py-2.5 text-center"
+          onclick="swapValues()">
+          Đổi chỗ
+        </button>
+      </div>
+    </form>
+
+    <!-- Kết quả -->
+    <div class="max-w-xl mx-auto mt-10 space-y-3">
+      <div id="show_arr" class="text-gray-800 text-sm"></div>
+      <div id="last_action" class="text-gray-600 text-sm"></div>
+      <div id="show_rs" class="bg-white border border-gray-200 rounded-lg p-4 text-sm leading-6"></div>
+    </div>
+  </div>
+
+  <script src="./js/baiTap1.js"></script>
+</body>
+</html>
